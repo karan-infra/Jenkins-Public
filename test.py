@@ -1,4 +1,4 @@
-#this is line one
+
 name = "K"
 age = 22
 
@@ -13,3 +13,4 @@ b = 20
 result = a + b
 
 print("Addition:", result)
+print("Jenkins SCM integration is working")
